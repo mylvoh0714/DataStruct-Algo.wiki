@@ -1,14 +1,22 @@
 O Θ Ω  
 
 ### < MergeSort >  
-Divide  :  
-Conquer :  
-Combine :  
+- Divide  : trivial  
+- Conquer :   
+- Combine : ★
+
+### < QuickSort >  
+Sorts "in place" (like insertion sort, but not like merge sort)  
+  
+- Divide : ★ aka. <b>Partition </b>  
+<b>Fix</b> one element by one divide.(=<b>pivot</b> element)  
+- Conquer :  
+- Combine : 
 
 ### < Binary Search >  
-Divide  :  
-Conquer  :  
-Combine  :  
+- Divide  :  
+- Conquer  :  
+- Combine  :  
 
 ### < Powering a Number >  
 T(n) = T(n/2) + Θ(1) => T(n) = Θ(log n)  
