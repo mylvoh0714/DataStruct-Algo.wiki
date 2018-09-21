@@ -18,7 +18,7 @@ Naive recursion : Ω( x^n ) where x = (1 + root(n)^2 )
 --> Bottom-up
 
 ### < Matrix multiplication >  
-Naive : n^4 -> n^3(memoization)
+Naive : n^4 -> n^3(memoization)  
 --> n x n matrix = 2 x 2 matrix of (n/2)x(n/2) submatrices  
     T(n) = 8*(T/2) + Θ(n^2), by master method : Still O(n^3)  
   
