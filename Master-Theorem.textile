@@ -1,0 +1,10 @@
+T(n) = a*T(n/b) + f(n) where a >= 1 and b > 1 and f is asymtotically positive
+
+1. If f(n) = Θ(n^c) where c < logba   
+  -> T(n) = Θ(n^Logba)
+
+2. If f(n) = Θ(n^c) where c = logba   
+  -> T(n) = Θ(n^c*Log n)
+
+3.If f(n) = Θ(n^c) where c > logba   
+  -> T(n) = Θ(f(n))
