@@ -17,7 +17,3 @@ within the sequence might be expensive.
 
 **Understanding potentials**  
  -> 수식이 너무많아 책으로...  
-
-
-
-
